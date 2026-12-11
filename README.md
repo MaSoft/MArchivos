@@ -4,8 +4,8 @@ Gestor de archivos para el ordenador y el móvil: tus nubes, tus servidores (car
 
 **Aplicación gratuita para Windows y Android desarrollada por [Masoft.es](https://masoft.es)**
 
-- **Windows 1.1.2:** [instalador](https://github.com/MaSoft/MArchivos/releases/download/escritorio-v1.1.2/MArchivos_Setup_v1.1.2.exe) o [ejecutable único](https://github.com/MaSoft/MArchivos/releases/download/escritorio-v1.1.2/MArchivos_v1.1.2.exe)
-- **Android 1.4.5:** [APK](https://github.com/MaSoft/MArchivos/releases/download/android-v1.4.5/MArchivos-1.4.5.apk)
+- **Windows 1.3.0:** [instalador](https://github.com/MaSoft/MArchivos/releases/download/escritorio-v1.3.0/MArchivos_Setup_v1.3.0.exe) o [ejecutable único](https://github.com/MaSoft/MArchivos/releases/download/escritorio-v1.3.0/MArchivos_v1.3.0.exe)
+- **Android 1.6.2:** [APK](https://github.com/MaSoft/MArchivos/releases/download/android-v1.6.2/MArchivos-1.6.2.apk)
 
 Más información y los manuales también en [masoft.es](https://masoft.es/descargas.html#marchivos).
 
@@ -13,12 +13,12 @@ Más información y los manuales también en [masoft.es](https://masoft.es/desca
 
 Son dos aplicaciones independientes con el mismo nombre: cada una da de alta sus propias nubes y servidores, y el PC y el móvil no se sincronizan entre sí.
 
-## Windows 1.1.2
+## Windows 1.3.0
 
-**Windows 10 / 11 · 64 bits** · [Página de la versión](https://github.com/MaSoft/MArchivos/releases/tag/escritorio-v1.1.2)
+**Windows 10 / 11 · 64 bits** · [Página de la versión](https://github.com/MaSoft/MArchivos/releases/tag/escritorio-v1.3.0)
 
-- **Instalador:** [`MArchivos_Setup_v1.1.2.exe`](https://github.com/MaSoft/MArchivos/releases/download/escritorio-v1.1.2/MArchivos_Setup_v1.1.2.exe) · 47,6 MB · SHA-256 `822c81cf75515174b5fdc654694564ab0d10e644b8943c9b631ddc4fd9f50909`
-- **Ejecutable único (sin instalar):** [`MArchivos_v1.1.2.exe`](https://github.com/MaSoft/MArchivos/releases/download/escritorio-v1.1.2/MArchivos_v1.1.2.exe) · 67,8 MB · SHA-256 `9b177f1a53bffbf14ae5ff4cb4bc97aa9e5b1a2187245c58395c427e4d42aaa0`
+- **Instalador:** [`MArchivos_Setup_v1.3.0.exe`](https://github.com/MaSoft/MArchivos/releases/download/escritorio-v1.3.0/MArchivos_Setup_v1.3.0.exe) · 46,1 MB · SHA-256 `7673444350d602fedb3d9e41f6a5b94bfa9b6c454996c6b9eddc691cb370da1a`
+- **Ejecutable único (sin instalar):** [`MArchivos_v1.3.0.exe`](https://github.com/MaSoft/MArchivos/releases/download/escritorio-v1.3.0/MArchivos_v1.3.0.exe) · 65,3 MB · SHA-256 `82c4c2ded7c7a8a594b9672d6f4b6891273fdfd8a0d1f95698e678711ede9a50`
 
 ### Qué hace
 - Dos paneles, cada uno en una nube (OneDrive, Google Drive, Dropbox, Box, pCloud, Yandex Disk, MEGA, S3), un servidor o una unidad de tu equipo.
@@ -48,11 +48,11 @@ Son dos aplicaciones independientes con el mismo nombre: cada una da de alta sus
 | ![Dos paneles](capturas/02-pc-pc_explorar.webp)<br>**Dos paneles.** Tu equipo a un lado y el servidor al otro: copiar o mover arrastrando. | ![Conexiones](capturas/03-pc-pc_conexiones.webp)<br>**Conexiones.** Nubes y servidores; se añaden eligiendo el tipo. |
 | ![Transferencias](capturas/04-pc-pc_transferencias.webp)<br>**Transferencias.** Cola con avance, historial y estado de cada una. | ![Comparar](capturas/05-pc-pc_comparar.webp)<br>**Comparar.** Qué está solo en una carpeta, qué es distinto y qué es igual, con su avance. |
 
-## Android 1.4.5
+## Android 1.6.2
 
-**Android 13 o superior** · [Página de la versión](https://github.com/MaSoft/MArchivos/releases/tag/android-v1.4.5)
+**Android 13 o superior** · [Página de la versión](https://github.com/MaSoft/MArchivos/releases/tag/android-v1.6.2)
 
-- **APK:** [`MArchivos-1.4.5.apk`](https://github.com/MaSoft/MArchivos/releases/download/android-v1.4.5/MArchivos-1.4.5.apk) · 75,5 MB · SHA-256 `b7fab2ece6e798030642996c1096a4e17bf49f954d3a9588b657ded60ced2120`
+- **APK:** [`MArchivos-1.6.2.apk`](https://github.com/MaSoft/MArchivos/releases/download/android-v1.6.2/MArchivos-1.6.2.apk) · 75,5 MB · SHA-256 `be2c4dec8bcebd945655608d20ed930cea03f77a817f333354d23a4496e5a51a`
 
 ### Qué hace
 - Memoria interna, tarjeta SD y pendrives o discos por USB (OTG), con el espacio libre de cada uno.
